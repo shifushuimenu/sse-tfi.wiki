@@ -1,5 +1,18 @@
 # Recommended test cases for code verification
 ## 1. Paramagnetic spins
+Input file: 
+~~~~
+J_1 		= 0.0 ! (+1.0) Set to zero !
+hx  		= 1.0
+beta 		= 20.0 ! Changed inside the source code file by hand.
+nx   		= 3
+ny   		= 3
+n_sites 	= 9
+ntherm_step = 10000
+nmeas_step  = 10000
+Nbin        = 10
+~~~~
+
 * In `ssetfi_main.f90`, set `J_interaction_matrix(:,:) = 0` so that long-range interactions 
 are set to zero and \
 in the input file `simparams.in` set `J_1=0` to remove also the 
