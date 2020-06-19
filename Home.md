@@ -5,5 +5,6 @@ are set to zero and \
 in the input file `simparams.in` set `J_1=0` to remove also the 
 nearest neighbour interactions. 
 * By comparing the energy curve E(T) with exact diagonalization one can check that the energy scales are correct.
+* High-precision run for one data point.
 
 ## 2. Ferromagnetic nearest neighbour interactions 
