@@ -21,3 +21,5 @@ nearest neighbour interactions.
 * High-precision run for one data point (hx, T).
 
 ## 2. Ferromagnetic nearest neighbour interactions 
+* Set the interactions to a very small ferromagnetic (FM) value: `J_interaction_matrix(:,:) = -0.01` (Note the minus sign for FM interactions) \
+  The energy curve E(T) should barely change compared to the paramagnetic test case. 
