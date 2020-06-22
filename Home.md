@@ -24,4 +24,6 @@ nearest neighbour interactions.
 * Set the interactions to a very small ferromagnetic (FM) value: `J_interaction_matrix(:,:) = -0.01` (Note the minus sign for FM interactions) \
 The energy curve E(T) should be almost identical to the paramagnetic case if the constants added to the Hamiltonian 
 have been properly subtracted. 
+
+## 3. Antiferromagnetic nearest neighbour interactions
  
