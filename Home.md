@@ -28,6 +28,6 @@ have been properly subtracted.
 ## 3. Antiferromagnetic nearest neighbour interactions
 
 ## 4. Plaquette update 
-* When the linked list is built, the logical variable < t_BondOperator%PRIVILEGED_LEG_IS_MAJORITY_LEG > 
-  for each plaquette operator.
+
+## 5. Plaquette and bond-based update together
  
