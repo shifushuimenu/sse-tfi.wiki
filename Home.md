@@ -26,4 +26,7 @@ The energy curve E(T) should be almost identical to the paramagnetic case if the
 have been properly subtracted. 
 
 ## 3. Antiferromagnetic nearest neighbour interactions
+
+## 4. Plaquette update 
+* Check the consistency
  
