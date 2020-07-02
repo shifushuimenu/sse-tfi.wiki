@@ -31,7 +31,8 @@ have been properly subtracted.
 
 ## 5. Plaquette- and bond-based update combined together
 
-![caption here](figures/compare_AFM_ferri_hx0.8.png)
+![Caption here](https://github.com/shifushuimenu/SSE_TFI/blob/master/figures/compare_AFM_ferri_hx0.8-1.png)
+![Caption here](https://github.com/shifushuimenu/SSE_TFI/blob/master/figures/compare_AFM_ferri_temp0.3-1.png)
 
 
  
