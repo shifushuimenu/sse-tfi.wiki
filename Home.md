@@ -31,6 +31,6 @@ have been properly subtracted.
 
 ## 5. Plaquette- and bond-based update combined together
 
-![caption here](figures/compare_AFM_ferri_hx0.8.pdf)
+![caption here](figures/compare_AFM_ferri_hx0.8.png)
 
  
