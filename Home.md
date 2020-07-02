@@ -29,5 +29,7 @@ have been properly subtracted.
 
 ## 4. Plaquette update 
 
-## 5. Plaquette and bond-based update together
+## 5. Plaquette- and bond-based update combined together
+
+
  
