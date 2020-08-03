@@ -1,0 +1,1 @@
+## Scaling of CPU time with number of sites 
