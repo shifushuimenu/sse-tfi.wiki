@@ -34,8 +34,4 @@ have been properly subtracted.
 <img src="https://github.com/shifushuimenu/SSE_TFI/blob/longitudinal_field/figures/verify_nnAFM_hzinhomog.png" width="400">
  
 ## 5. Rydberg chain
-\begin{math}
-H_{\text{Ryd}} = \sum_{i=1}^{N}\left\{\frac{\Omega}{2}\left( |g\rangle_i \langle r|_i + | r \rangle_i \langle g|_i \right) 
-                 - \Delta |r\rangle_i \langle r|_i \right\}
-\end{math}
 <img src="https://github.com/shifushuimenu/SSE_TFI/blob/longitudinal_field/figures/Szq_Rydberg_chain_L10.png" width="400">
