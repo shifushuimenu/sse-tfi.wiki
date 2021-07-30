@@ -25,16 +25,12 @@ nearest neighbour interactions.
 The energy curve E(T) should be almost identical to the paramagnetic case if the constants added to the Hamiltonian 
 have been properly subtracted. 
 
-## 3. Antiferromagnetic nearest neighbour interactions
-
-## 4. Plaquette update 
-
-## 5. Plaquette- and bond-based update combined together
+## 3. Plaquette- and bond-based update combined together
 
 ![Caption here](https://github.com/shifushuimenu/SSE_TFI/blob/master/figures/compare_AFM_ferri_hx0.8-1.png)
 ![Caption here](https://github.com/shifushuimenu/SSE_TFI/blob/master/figures/compare_AFM_ferri_temp0.3-1.png)
 
-## 5. Site-dependent longitudinal field 
-![Caption here](https://github.com/shifushuimenu/SSE_TFI/blob/longitudinal_field/figures/verify_nnAFM_hzinhomog.png
+## 4. Site-dependent longitudinal field 
+![Caption here](https://github.com/shifushuimenu/SSE_TFI/blob/longitudinal_field/figures/verify_nnAFM_hzinhomog.png)
 
  
