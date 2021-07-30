@@ -34,3 +34,4 @@ have been properly subtracted.
 <img src="https://github.com/shifushuimenu/SSE_TFI/blob/longitudinal_field/figures/verify_nnAFM_hzinhomog.png" width="400">
  
 ## Rydberg chain
+<img src="https://github.com/shifushuimenu/SSE_TFI/blob/longitudinal_field/figures/Szq_Rydberg_chain_L10.png" width="400">
