@@ -33,5 +33,5 @@ have been properly subtracted.
 ## 4. Site-dependent longitudinal field 
 <img src="https://github.com/shifushuimenu/SSE_TFI/blob/longitudinal_field/figures/verify_nnAFM_hzinhomog.png" width="400">
  
-## Rydberg chain
+## 5. Rydberg chain
 <img src="https://github.com/shifushuimenu/SSE_TFI/blob/longitudinal_field/figures/Szq_Rydberg_chain_L10.png" width="400">
