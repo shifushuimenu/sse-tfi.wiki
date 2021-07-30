@@ -34,5 +34,7 @@ have been properly subtracted.
 ![Caption here](https://github.com/shifushuimenu/SSE_TFI/blob/master/figures/compare_AFM_ferri_hx0.8-1.png)
 ![Caption here](https://github.com/shifushuimenu/SSE_TFI/blob/master/figures/compare_AFM_ferri_temp0.3-1.png)
 
+## 5. Site-dependent longitudinal field 
+![Caption here](https://github.com/shifushuimenu/SSE_TFI/blob/longitudinal_field/figures/verify_nnAFM_hzinhomog.png
 
  
